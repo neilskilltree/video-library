@@ -1,0 +1,29 @@
+# Video Library 影片架構庫
+
+> 這是一個公開的影片骨架圖書館。只收「怎麼講」，不收題材點子，也不決定最後要輸出成什麼格式。
+
+本站：https://neilskilltree.github.io/video-library/
+
+## 給 AI 讀的檔案
+
+- [AGENT.md](https://neilskilltree.github.io/video-library/AGENT.md)：工作流程
+- [cards.json](https://neilskilltree.github.io/video-library/cards.json)：全部正式卡片的完整內容（一句指令、系統規則、骨架步驟）
+
+## 目前庫存
+
+目前共 1 張卡。
+
+- 開頭：還沒有卡
+- 中段骨架：1 張（問題接力（每個答案只給一半））
+- 結尾：還沒有卡
+- 風格：還沒有卡
+
+## 工作流程（摘要）
+
+1. 先讀 https://neilskilltree.github.io/video-library/cards.json
+2. 分析使用者貼的想法、文案或腳本（可能是口述轉文字，可能很雜），判斷它是什麼類型、大概多長
+3. 依類型和長短標籤篩選，組出三組「開頭＋中段＋結尾」搭配，每組說明為什麼適合；若某類還沒有卡，要誠實說明，不要編造
+4. 讓使用者選一組
+5. 把選定的卡片內容和使用者的想法交給下一步。輸出格式由使用者決定，不要預設
+
+只能判斷骨架適不適合，不得保證流量或成效。

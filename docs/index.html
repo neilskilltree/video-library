@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>挑骨架 · 影片架構庫</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <p class="eyebrow">影片架構庫</p>
+      <h1>挑骨架</h1>
+      <p class="lede">這是一個公開的影片骨架圖書館。貼上你的想法、文案或腳本，篩選類型和長度，勾選開頭、中段骨架、結尾和風格，再複製給下一步的 AI。</p>
+    </header>
+
+    <section id="inventory" class="inventory" aria-label="庫存總覽">
+      <h2>庫存總覽</h2>
+      <p id="inventory-total" class="inventory-total"></p>
+      <div id="inventory-grid" class="inventory-grid"></div>
+    </section>
+
+    <section class="idea-block">
+      <label for="idea">貼上你的想法／文案／腳本</label>
+      <textarea id="idea" placeholder="例如：我想講一個大家都以為很簡單、其實沒那麼簡單的現象。"></textarea>
+    </section>
+
+    <section class="filters" aria-label="篩選">
+      <div class="filter-row">
+        <span class="filter-label">位置</span>
+        <div class="pills" id="position-pills"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">類型</span>
+        <div class="pills" id="type-pills"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">長短</span>
+        <div class="pills" id="length-pills"></div>
+      </div>
+      <button type="button" id="clear-filters" class="text-btn">清除篩選</button>
+    </section>
+
+    <section aria-label="卡片列表">
+      <div class="results-meta" id="results-meta"></div>
+      <div id="cards" class="cards"></div>
+      <div id="empty" class="empty" hidden>還沒有卡</div>
+    </section>
+  </div>
+
+  <div id="dock" class="dock-fixed" hidden>
+    <div class="dock-inner">
+      <div>
+        <strong id="dock-count">已選 0 張</strong>
+        <p id="dock-names"></p>
+      </div>
+      <button type="button" id="open-brief" class="primary">複製給 AI</button>
+    </div>
+  </div>
+
+  <dialog id="brief-dialog" aria-labelledby="brief-title">
+    <div class="dialog-head">
+      <h2 id="brief-title">要複製給下一步的 brief</h2>
+      <button type="button" id="close-brief" class="ghost">關閉</button>
+    </div>
+    <textarea id="brief-text" readonly></textarea>
+    <div class="dialog-actions">
+      <span></span>
+      <button type="button" id="copy-brief" class="primary">複製給 AI</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
