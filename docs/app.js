@@ -114,13 +114,15 @@
   }
 
   function buildBrief(idea, cards) {
-    const ideaText = (idea || "").trim() || "（還沒貼想法，先依骨架提案）";
+    const ideaText = (idea || "").trim();
     const parts = [];
     parts.push("【影片骨架 brief】");
     parts.push("");
-    parts.push("■ 我的想法");
-    parts.push(ideaText);
-    parts.push("");
+    if (ideaText) {
+      parts.push("■ 我的想法");
+      parts.push(ideaText);
+      parts.push("");
+    }
     parts.push(`■ 選用的骨架（${cards.length} 張）`);
     cards.forEach((card, i) => {
       parts.push("");
