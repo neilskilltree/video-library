@@ -23,7 +23,7 @@
 
 ## 給 AI 的用法
 
-請先讀網站上的 [AGENT.md](https://neilskilltree.github.io/video-library/AGENT.md) 和 [cards.json](https://neilskilltree.github.io/video-library/cards.json)。入口索引是 [llms.txt](https://neilskilltree.github.io/video-library/llms.txt)。
+請先讀網站上的 [AGENT.md](https://neilskilltree.github.io/video-structure-library/AGENT.md) 和 [cards.json](https://neilskilltree.github.io/video-structure-library/cards.json)。入口索引是 [llms.txt](https://neilskilltree.github.io/video-structure-library/llms.txt)。
 
 加卡後在倉庫根目錄執行：`python3 tools/build_index.py`，會更新 INDEX.md、docs/cards.json、docs/llms.txt、docs/AGENT.md。不要手改這些自動產生的檔。
 

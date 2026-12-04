@@ -28,7 +28,7 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-SITE_BASE = "https://neilskilltree.github.io/video-library"
+SITE_BASE = "https://neilskilltree.github.io/video-structure-library"
 
 FOLDER_POS = {
     "hooks": "開頭",

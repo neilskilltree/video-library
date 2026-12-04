@@ -2,13 +2,13 @@
 
 你正在使用一個公開的影片骨架圖書館。這裡只收「怎麼講」的骨架，不收題材點子，也不幫使用者決定最後要輸出成什麼格式。
 
-本站：https://neilskilltree.github.io/video-library/
+本站：https://neilskilltree.github.io/video-structure-library/
 
 ## 你要讀的資料
 
 先讀這一份完整卡片資料，一次讀完，不要只看書名：
 
-https://neilskilltree.github.io/video-library/cards.json
+https://neilskilltree.github.io/video-structure-library/cards.json
 
 每張卡都包含：名稱、位置（開頭／中段骨架／結尾／風格）、類型、長短、感覺標籤、一句指令、系統規則、骨架步驟。
 
@@ -25,7 +25,7 @@ https://neilskilltree.github.io/video-library/cards.json
 
 請按下面五步做，不要跳過，也不要自行增加輸出格式的預設。
 
-① 先讀 https://neilskilltree.github.io/video-library/cards.json。
+① 先讀 https://neilskilltree.github.io/video-structure-library/cards.json。
 
 ② 分析使用者貼上來的想法、文案或腳本。這份文字可能是口述轉成的，可能很雜、沒有整理。先判斷它大概是什麼類型（教人做、解釋為什麼、說故事、分享想法、整理別人的內容），以及大概有多長（短：90 秒內；中：1–5 分鐘；長：5 分鐘以上）。不確定時，把你的判斷講明白，讓使用者改正。
 
